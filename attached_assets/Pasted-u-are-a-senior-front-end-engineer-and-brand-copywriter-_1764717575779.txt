@@ -1,0 +1,256 @@
+u are a senior front-end engineer and brand copywriter.
+Build a complete, production-ready, responsive website for Oakwood Growth Partners, an independent SMB investment and growth firm.
+
+Use the structure, voice, and layout style from the attached personal site screenshot (hero, “About Me”, “Brands I’ve Helped Grow”, succession options table, and contact form) as a loose reference, but adapt all content and branding to Oakwood Growth Partners as a firm rather than as an individual.
+
+1. Tech + Structure
+
+Build a single-page React app with clear components, for example:
+Header, Hero, AboutOakwood, WhatWeDo, SuccessionOptions, Experience, Founder, ForAdvisors, Contact, Footer.
+
+Use semantic HTML and clean, maintainable CSS (or CSS modules).
+
+Fully responsive: looks great on desktop, tablet, and mobile.
+
+Use smooth scroll for nav links.
+
+2. Brand & Visual Style
+
+Brand name: Oakwood Growth Partners.
+
+Positioning: “Equity + hands-on digital and operational support for small and midsize businesses.”
+
+Visual feel:
+
+Clean, modern, trustworthy, founder-led.
+
+Color palette:
+
+Deep green primary (evokes “oak” and long-term stability)
+
+Off-white / light gray background
+
+Warm neutral accent (muted gold/tan)
+
+Dark gray for body text
+
+Plenty of white space, subtle card shadows, light dividers.
+
+Typography: modern sans-serif (e.g., Inter, system fonts).
+
+Create a simple wordmark in the header: “Oakwood Growth Partners” (text only; leave space for a future logo).
+
+3. Navigation
+
+Sticky top nav with links that smooth-scroll to sections:
+
+Home
+
+About
+
+What We Do
+
+Succession Options
+
+Experience
+
+Founder
+
+For Advisors & Brokers
+
+Contact
+
+4. Hero Section (Home)
+
+Create a hero structurally similar to the one on the personal site (large background image, main headline, two CTAs), but rewrite for Oakwood Growth Partners as a firm.
+
+Headline options (choose one or craft a similar one):
+
+“Equity + Digital Execution for Growing Small and Midsize Businesses”
+
+“Partnering With Owner-Led Businesses Through Capital and Hands-On Support”
+
+“Flexible Equity and Modern Operations for SMBs”
+
+Subheadline:
+1–2 sentences explaining that Oakwood Growth Partners provides flexible equity injection plus hands-on digital, marketing, and operational expertise to help SMBs grow, professionalize, and transition smoothly.
+
+Buttons:
+
+Primary CTA: “Let’s Talk” → scroll to Contact
+
+Secondary CTA: “How We Partner With Owners” → scroll to Succession Options
+
+Do not focus on North Carolina in the hero; keep geography broad (e.g., “small and midsize businesses across the U.S.” or “across the Southeast”) without overemphasis.
+
+5. Section: About Oakwood Growth Partners
+
+Create a section titled “About Oakwood Growth Partners” inspired by the “About Me” layout on the personal site but written in firm voice (“we” instead of “I”).
+
+Content themes:
+
+Oakwood is an independent investment and growth firm that partners with small and midsize, owner-led businesses.
+
+We provide minority or majority equity investments combined with hands-on digital and operational support.
+
+Unlike traditional private equity, we are operator-investors: we work side-by-side with management teams, bringing practical, digital-first tools instead of just spreadsheets and board decks.
+
+Emphasize values-driven, long-term, people-first approach (you can mirror the tone of values-driven leadership from the personal site but rewrite in a firm context).
+
+6. Section: What We Do
+
+Create a section titled “What We Do” with 3–4 cards describing Oakwood’s core capabilities:
+
+Flexible Equity Investment
+Growth capital, recapitalizations, or succession solutions for owners who want liquidity and a long-term partner.
+
+Digital Growth & Customer Acquisition
+Experience in SEO, paid media, analytics, and conversion optimization—helping bring digital discipline to traditional businesses.
+
+Operational Excellence & Analytics
+Building reporting, pricing tools, dashboards, and process automation to support better decisions and scalable operations.
+
+Strategic Support & Governance
+Helping owners professionalize planning, KPIs, and leadership without losing the culture that made the business successful.
+
+Explain clearly that Oakwood blends capital + digital + operations.
+
+7. Section: Succession Options for Owners
+
+Adapt the succession table from the personal site into an Oakwood-branded section titled “Succession Options for Owners”. Structure it similarly to the three-column table, but write everything from the firm’s perspective.
+
+Columns (example headings):
+
+Step In as Your No. 2 (Earn-In Partnership)
+
+Extended Handoff (Stay-On Transition)
+
+Immediate Sale (Clean Exit)
+
+For each column, include short bullets or a mini-table row set echoing the original categories:
+
+Ownership Structure
+
+Your Involvement as the Seller
+
+Our Role as Partner/Operator
+
+Timing of Transition
+
+Best Fit For…
+
+Make sure copy communicates flexibility: Oakwood can design transition paths that match the owner’s goals—whether they want to stay involved for years, gradually step back, or move on quickly—without referencing specific NC language.
+
+8. Section: Experience (Brands We’ve Helped Grow)
+
+Inspired by the “Brands I’ve Helped Grow” section, create a “Experience & Background” section for Oakwood.
+
+Short intro paragraph: Oakwood is backed by experience building and growing digital and operational capabilities at well-known companies and real SMBs.
+
+Then a responsive grid of “experience cards” (no actual logos needed; use text blocks). Each card contains:
+
+Company name
+
+1-sentence description of the type of work done.
+
+Include entries like:
+
+Red Ventures – digital marketing and performance growth experience.
+
+Bankrate – product, analytics, and customer acquisition for a large financial marketplace.
+
+Condé Nast – digital media and audience growth collaboration.
+
+Oakwood Outfitters – founder-led college venture that built real repeat customers and operations.
+
+Shore Community Services – board experience supporting nonprofit governance.
+
+GRE Insider / other small projects – examples of building and scaling new digital initiatives.
+
+Tie this back to Oakwood’s ability to bring big-company digital tools to owner-led SMBs.
+
+9. Section: Founder
+
+Create a “Meet Our Founder” section with a layout similar to the “About Me” content, but framed as a founder bio for Wes inside a firm site.
+
+Include:
+
+Photo placeholder.
+
+Name: Wes Stroud – Founder, Oakwood Growth Partners.
+
+Short paragraphs (3–5 sentences) summarizing:
+
+Background in digital marketing, analytics, and operations.
+
+Experience helping companies improve websites, lead generation, customer journeys, and internal processes.
+
+Current MBA studies at Northwestern’s Kellogg School of Management, with focus on finance and entrepreneurship.
+
+Motivation: partnering with business owners to build lasting, values-driven companies and to shoulder the responsibility of day-to-day leadership when appropriate.
+
+Avoid heavy North Carolina emphasis; you can reference “deep roots in the Southeast” in one sentence, but don’t make it the central theme.
+
+10. Section: For Advisors & Brokers
+
+Add a section titled “For Advisors & Brokers” addressing the brokered outreach use case.
+
+Include bullets such as:
+
+Oakwood is a serious, well-prepared buyer for healthy SMBs.
+
+Comfortable with SBA-backed deals, bank financing, seller notes, and creative structures.
+
+Brings an operator’s mindset—high certainty of close, realistic diligence, and collaborative approach with management.
+
+Open to opportunities in service businesses, niche B2B, and other sectors where digital operations and analytics can materially move the needle.
+
+Add a secondary CTA like “Share a Deal With Us” that scrolls to the Contact section.
+
+11. Contact Section
+
+Build a contact section similar in layout to the one on the personal site but with Oakwood branding.
+
+Include:
+
+Short, friendly intro: invite owners, advisors, and brokers to reach out confidentially about potential opportunities or succession planning.
+
+Contact form fields:
+
+Name (required)
+
+Email (required)
+
+Phone (optional)
+
+Company
+
+Role (Owner / Advisor / Broker / Other – dropdown)
+
+Message (“Tell us a bit about your business or opportunity…”)
+
+Placeholder email to display under the form: wes@oakwoodgrowthpartners.com.
+
+12. Footer
+
+Footer content:
+
+“© Oakwood Growth Partners [CURRENT YEAR]. All rights reserved.”
+
+Location line: “Based in the U.S. and focused on small and midsize businesses.”
+
+Simple back-to-top link.
+
+Small tagline: “Equity + Digital Execution for SMBs.”
+
+13. Copy & Tone Guidelines
+
+Tone: professional, thoughtful, and founder-led; approachable but serious.
+
+No jargon like “unlock synergies” or “maximizing stakeholder value.” Use plain English.
+
+Do not frame Oakwood as searching for a single business; instead, position it as an ongoing partner to SMBs through equity and operational expertise.
+
+Keep references to geography light and non-central; the focus is on background, flexible succession options, and digital-first operations, echoing but not copying the personal site.
+
+Generate all necessary React components, styles, and content so the site runs immediately in Replit.
