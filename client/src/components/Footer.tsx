@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
           <div>
             <img 
-              src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/Oakwood+Growth+Partners+Logo.png" 
+              src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/Oakwood+Growth+Partners+Logo.png?v=resized" 
               alt="Oakwood Growth Partners" 
               className="h-10 w-auto object-contain mb-4 brightness-0 invert opacity-90"
             />

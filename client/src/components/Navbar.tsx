@@ -47,7 +47,7 @@ export default function Navbar() {
           className="block transition-opacity hover:opacity-80"
         >
           <img 
-            src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/Oakwood+Growth+Partners+Logo.png" 
+            src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/Oakwood+Growth+Partners+Logo.png?v=resized" 
             alt="Oakwood Growth Partners" 
             className="h-14 w-auto object-contain"
           />
