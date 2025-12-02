@@ -43,9 +43,7 @@ export default function Services() {
           <h2 className="text-sm font-bold tracking-widest text-secondary uppercase mb-4">
             Our Expertise
           </h2>
-          <h3 className="text-3xl md:text-4xl font-bold text-primary mb-6 font-heading">
-            Blending Capital, Digital, and Operations
-          </h3>
+          <h3 className="text-3xl md:text-4xl font-bold text-primary mb-6 font-heading">Blending Digital, Operations, and Practical Capital</h3>
           <p className="text-lg text-gray-600">
             We bring more than just a check. Our team integrates directly with yours to solve growth challenges and modernize operations.
           </p>
