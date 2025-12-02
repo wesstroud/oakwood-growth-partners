@@ -37,9 +37,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
             className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed max-w-2xl"
-          >
-            Oakwood Growth Partners provides flexible equity injection plus hands-on digital, marketing, and operational expertise to help SMBs grow, professionalize, and transition smoothly.
-          </motion.p>
+          >Oakwood Growth Partners works side-by-side with small and midsize businesses to modernize operations, build digital growth engines, and support smooth ownership transitions. We also bring flexible equity capital when it helps the plan, backed by a network of self-funded and independent sponsor investors.</motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
