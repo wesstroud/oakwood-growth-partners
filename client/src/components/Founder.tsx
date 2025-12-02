@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import founderImg from "@assets/generated_images/professional_headshot_for_founder_bio.png";
 
 export default function Founder() {
   return (
@@ -16,7 +15,7 @@ export default function Founder() {
             <div className="relative">
               <div className="absolute inset-0 bg-secondary/20 translate-x-4 translate-y-4 rounded-2xl -z-10" />
               <img
-                src={founderImg}
+                src="https://wesstroud.s3.us-east-2.amazonaws.com/headshot-2025.jpg"
                 alt="Wes Stroud"
                 className="w-full aspect-[4/5] object-cover rounded-2xl shadow-xl grayscale-[10%] hover:grayscale-0 transition-all duration-500"
               />
