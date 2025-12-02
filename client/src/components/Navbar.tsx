@@ -44,12 +44,13 @@ export default function Navbar() {
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
         <a
           href="#"
-          className={cn(
-            "text-xl md:text-2xl font-bold tracking-tight transition-colors font-heading",
-            isScrolled ? "text-primary" : "text-primary"
-          )}
+          className="block transition-opacity hover:opacity-80"
         >
-          Oakwood Growth Partners
+          <img 
+            src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/Oakwood+Growth+Partners+Logo.png" 
+            alt="Oakwood Growth Partners" 
+            className="h-14 w-auto object-contain"
+          />
         </a>
 
         {/* Desktop Nav */}

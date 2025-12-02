@@ -11,7 +11,11 @@ export default function Footer() {
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
           <div>
-            <h3 className="text-2xl font-bold font-heading mb-2">Oakwood Growth Partners</h3>
+            <img 
+              src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/Oakwood+Growth+Partners+Logo.png" 
+              alt="Oakwood Growth Partners" 
+              className="h-10 w-auto object-contain mb-4 brightness-0 invert opacity-90"
+            />
             <p className="text-gray-400">Equity + Digital Execution for SMBs</p>
           </div>
           
