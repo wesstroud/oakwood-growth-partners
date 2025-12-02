@@ -22,7 +22,6 @@ export default function Hero() {
           className="w-full h-full object-cover"
         />
       </div>
-
       <div className="container mx-auto px-6 md:px-12 relative z-20">
         <div className="max-w-3xl">
           <motion.div
@@ -30,9 +29,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary leading-[1.1] mb-6 tracking-tight font-heading">
-              Partnering With Owner-Led Businesses Through Capital and Hands-On Support
-            </h1>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary leading-[1.1] mb-6 tracking-tight font-heading">Helping Small Businesses Grow With Modern Operations and Digital Execution</h1>
           </motion.div>
 
           <motion.p
