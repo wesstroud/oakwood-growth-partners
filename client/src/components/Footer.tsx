@@ -1,0 +1,35 @@
+import { ArrowUp } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+export default function Footer() {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  return (
+    <footer className="bg-primary text-white py-12 border-t border-white/10">
+      <div className="container mx-auto px-6 md:px-12">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
+          <div>
+            <h3 className="text-2xl font-bold font-heading mb-2">Oakwood Growth Partners</h3>
+            <p className="text-gray-400">Equity + Digital Execution for SMBs</p>
+          </div>
+          
+          <Button
+            onClick={scrollToTop}
+            variant="outline"
+            size="icon"
+            className="rounded-full border-white/20 text-white hover:bg-white/10 hover:text-white"
+          >
+            <ArrowUp className="h-5 w-5" />
+          </Button>
+        </div>
+
+        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+          <p>&copy; {new Date().getFullYear()} Oakwood Growth Partners. All rights reserved.</p>
+          <p>Based in the U.S. and focused on small and midsize businesses.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

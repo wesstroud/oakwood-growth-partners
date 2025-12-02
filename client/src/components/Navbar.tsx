@@ -1,0 +1,105 @@
+import { useState, useEffect } from "react";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+export default function Navbar() {
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const navLinks = [
+    { name: "About", href: "#about" },
+    { name: "What We Do", href: "#what-we-do" },
+    { name: "Succession", href: "#succession" },
+    { name: "Experience", href: "#experience" },
+    { name: "Founder", href: "#founder" },
+    { name: "For Advisors", href: "#advisors" },
+  ];
+
+  const scrollToSection = (href: string) => {
+    setIsMobileMenuOpen(false);
+    const element = document.querySelector(href);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  return (
+    <nav
+      className={cn(
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out border-b border-transparent",
+        isScrolled
+          ? "bg-white/90 backdrop-blur-md shadow-sm border-gray-200 py-4"
+          : "bg-transparent py-6"
+      )}
+    >
+      <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
+        <a
+          href="#"
+          className={cn(
+            "text-xl md:text-2xl font-bold tracking-tight transition-colors font-heading",
+            isScrolled ? "text-primary" : "text-primary"
+          )}
+        >
+          Oakwood Growth Partners
+        </a>
+
+        {/* Desktop Nav */}
+        <div className="hidden lg:flex items-center gap-8">
+          {navLinks.map((link) => (
+            <button
+              key={link.name}
+              onClick={() => scrollToSection(link.href)}
+              className="text-sm font-medium text-gray-600 hover:text-primary transition-colors"
+            >
+              {link.name}
+            </button>
+          ))}
+          <Button
+            onClick={() => scrollToSection("#contact")}
+            className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 font-medium"
+          >
+            Contact Us
+          </Button>
+        </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="lg:hidden p-2 text-gray-600"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+        >
+          {isMobileMenuOpen ? <X /> : <Menu />}
+        </button>
+      </div>
+
+      {/* Mobile Nav */}
+      {isMobileMenuOpen && (
+        <div className="absolute top-full left-0 right-0 bg-white border-b border-gray-100 shadow-lg lg:hidden p-6 flex flex-col gap-4 animate-in slide-in-from-top-5">
+          {navLinks.map((link) => (
+            <button
+              key={link.name}
+              onClick={() => scrollToSection(link.href)}
+              className="text-left text-lg font-medium text-gray-600 hover:text-primary py-2 border-b border-gray-50 last:border-0"
+            >
+              {link.name}
+            </button>
+          ))}
+          <Button
+            onClick={() => scrollToSection("#contact")}
+            className="w-full mt-4 bg-primary text-white py-6 text-lg"
+          >
+            Contact Us
+          </Button>
+        </div>
+      )}
+    </nav>
+  );
+}
