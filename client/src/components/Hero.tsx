@@ -22,6 +22,7 @@ export default function Hero() {
           className="w-full h-full object-cover"
         />
       </div>
+
       <div className="container mx-auto px-6 md:px-12 relative z-20">
         <div className="max-w-3xl">
           <motion.div
@@ -29,7 +30,9 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary leading-[1.1] mb-6 tracking-tight font-heading">Helping Small Businesses Grow With Modern Operations and Digital Execution</h1>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary leading-[1.1] mb-6 tracking-tight font-heading">
+              Ready for Your Business's Next Chapter?
+            </h1>
           </motion.div>
 
           <motion.p
@@ -37,7 +40,9 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
             className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed max-w-2xl"
-          >Oakwood Growth Partners works side-by-side with small and midsize businesses to modernize operations, build digital growth engines, and support smooth ownership transitions. We also bring flexible equity capital when it helps the plan, backed by a network of self-funded and independent sponsor investors.</motion.p>
+          >
+            Oakwood Growth Partners works alongside owner-led small and midsize businesses to strengthen operations, modernize digital capabilities, and support thoughtful ownership transitions. We're builders and operators first, and we bring flexible equity capital when it helps the plan.
+          </motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -50,15 +55,15 @@ export default function Hero() {
               size="lg"
               className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 h-14 text-lg shadow-lg hover:shadow-xl transition-all"
             >
-              Let’s Talk
+              Talk With Our Founder
             </Button>
             <Button
-              onClick={() => scrollToSection("#succession")}
+              onClick={() => scrollToSection("#how-we-help")}
               variant="outline"
               size="lg"
               className="border-2 border-primary text-primary hover:bg-primary/5 rounded-full px-8 h-14 text-lg font-medium group"
             >
-              How We Partner With Owners
+              How We Help Your Business Grow
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </motion.div>

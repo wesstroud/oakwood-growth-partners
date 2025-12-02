@@ -16,12 +16,11 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "About", href: "#about" },
-    { name: "What We Do", href: "#what-we-do" },
-    { name: "Succession", href: "#succession" },
-    { name: "Experience", href: "#experience" },
-    { name: "Founder", href: "#founder" },
-    { name: "For Advisors", href: "#advisors" },
+    { name: "Our Story", href: "#our-story" },
+    { name: "Why Oakwood", href: "#why-oakwood" },
+    { name: "How We Help", href: "#how-we-help" },
+    { name: "Succession Options", href: "#succession" },
+    { name: "Capital & Investors", href: "#capital" },
   ];
 
   const scrollToSection = (href: string) => {
@@ -68,7 +67,7 @@ export default function Navbar() {
             onClick={() => scrollToSection("#contact")}
             className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 font-medium"
           >
-            Contact Us
+            Contact
           </Button>
         </div>
 
@@ -97,7 +96,7 @@ export default function Navbar() {
             onClick={() => scrollToSection("#contact")}
             className="w-full mt-4 bg-primary text-white py-6 text-lg"
           >
-            Contact Us
+            Contact
           </Button>
         </div>
       )}

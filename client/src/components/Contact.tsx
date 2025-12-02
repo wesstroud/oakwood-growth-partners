@@ -18,13 +18,13 @@ export default function Contact() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-sm font-bold tracking-widest text-secondary uppercase mb-4">
-              Contact Us
+              Get In Touch
             </h2>
             <h3 className="text-4xl font-bold text-primary mb-6 font-heading">
-              Let's Start a Conversation
+              Let's Talk
             </h3>
             <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
-              Whether you're a business owner considering your next steps, or an advisor with an opportunity to discuss, we'd love to hear from you. Schedule a confidential call below.
+              Whether you're just starting to think about your next chapter or actively exploring options, we're happy to be a sounding board. There's no obligation and no pressure—just a straightforward conversation about your business, your goals, and how we might help.
             </p>
           </div>
 
@@ -37,7 +37,7 @@ export default function Contact() {
           </div>
 
           <div className="mt-8 text-center">
-            <p className="text-gray-500 font-medium mb-2">Or email directly:</p>
+            <p className="text-gray-500 font-medium mb-2">Prefer email? You can reach us at</p>
             <a 
               href="mailto:wes@oakwoodgrowthpartners.com" 
               className="text-xl font-bold text-primary hover:text-secondary transition-colors"

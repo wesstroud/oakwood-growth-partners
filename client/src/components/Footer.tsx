@@ -16,7 +16,9 @@ export default function Footer() {
               alt="Oakwood Growth Partners" 
               className="h-10 w-auto object-contain mb-4 brightness-0 invert opacity-90"
             />
-            <p className="text-gray-400">Equity + Digital Execution for SMBs</p>
+            <p className="text-gray-400 max-w-md">
+              Helping small and midsize businesses grow with modern operations, digital execution, and thoughtful transitions.
+            </p>
           </div>
           
           <Button
@@ -31,7 +33,6 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
           <p>&copy; {new Date().getFullYear()} Oakwood Growth Partners. All rights reserved.</p>
-          <p>Based in the U.S. and focused on small and midsize businesses.</p>
         </div>
       </div>
     </footer>

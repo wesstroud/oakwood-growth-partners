@@ -1,11 +1,10 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Services from "@/components/Services";
+import OurStory from "@/components/OurStory";
+import WhyOakwood from "@/components/WhyOakwood";
+import HowWeHelp from "@/components/HowWeHelp";
 import Succession from "@/components/Succession";
-import Experience from "@/components/Experience";
-import Founder from "@/components/Founder";
-import Advisors from "@/components/Advisors";
+import Capital from "@/components/Capital";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -15,12 +14,11 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <About />
-        <Services />
+        <OurStory />
+        <WhyOakwood />
+        <HowWeHelp />
         <Succession />
-        <Experience />
-        <Founder />
-        <Advisors />
+        <Capital />
         <Contact />
       </main>
       <Footer />

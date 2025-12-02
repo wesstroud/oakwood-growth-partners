@@ -1,0 +1,297 @@
+PROMPT FOR REPLIT – UPDATE EXISTING OAKWOOD GROWTH PARTNERS APP (NOT FROM SCRATCH)
+
+You are editing the existing React single-page app in this Replit project for Oakwood Growth Partners.
+
+Do not rebuild the project from scratch and do not radically change the styling system. Keep the current React setup, routing (if any), and general look/feel. You may rename components, adjust section order, and slightly tweak layout, but focus mainly on:
+
+Replacing the current PE-first / capital-heavy copy
+
+Reorganizing sections to emphasize growth, operations, and owner partnership first
+
+Keeping equity/capital present but clearly secondary
+
+Use or adapt the existing components for hero/about/partnership/succession/investors/contact; only create new components if necessary.
+
+Update the site so it uses the exact copy below (minor formatting tweaks for headings/line breaks are fine).
+
+1. Header / Nav
+
+Keep the existing header styling, but update the brand text and nav labels.
+
+Brand text: Oakwood Growth Partners
+
+Nav items (scroll links):
+
+Home
+
+Our Story
+
+Why Oakwood
+
+How We Help
+
+Succession Options
+
+Capital & Investors
+
+Contact
+
+Hook each nav item to the matching section IDs.
+
+2. Hero Section
+
+Replace the existing hero text with:
+
+Headline:
+
+Ready for Your Business’s Next Chapter?
+
+Subheadline:
+
+Oakwood Growth Partners works alongside owner-led small and midsize businesses to strengthen operations, modernize digital capabilities, and support thoughtful ownership transitions. We’re builders and operators first, and we bring flexible equity capital when it helps the plan.
+
+Primary button: “Talk With Our Founder” → scroll to Contact section
+Secondary button: “How We Help Your Business Grow” → scroll to “How We Help” section
+
+Keep existing styling (background, layout, etc.) as much as possible.
+
+3. Our Story Section
+
+Find the current “About” / “About Oakwood” content and replace it with this section, titled “Our Story”:
+
+Heading:
+
+Our Story
+
+Paragraph 1:
+
+Oakwood Growth Partners was founded to give business owners a different kind of option when they start thinking about what’s next. Instead of choosing between a financial buyer focused on returns or a strategic buyer focused on synergies, Oakwood offers a hands-on partner who cares deeply about the people, customers, and communities behind the numbers.
+
+Paragraph 2:
+
+Our founder, Wes Stroud, has spent his career helping businesses grow using digital marketing, analytics, and operational improvements. He has built pricing tools, redesigned customer journeys, and worked closely with teams to turn messy data into clear decisions. Oakwood is the vehicle he created to bring that same practical toolset to owner-led businesses that are ready for their next stage of growth.
+
+Paragraph 3:
+
+For us, business is personal. We want to understand what your business means to you, what you want for your employees, and how you’d like your own role to evolve. Then we design a growth and transition plan around those goals.
+
+4. Why Oakwood Section
+
+Convert the existing “Why us” / “Partnership Model” / PE-style section into “Why Oakwood Instead of a Traditional Buyer?”. Use the current card/grid styles to render a 3-column comparison.
+
+Section heading:
+
+Why Oakwood Instead of a Traditional Buyer?
+
+Intro paragraph:
+
+Owners often feel stuck choosing between a traditional private equity fund and a large strategic buyer. Oakwood is intentionally different. We combine an operator’s mindset with ready access to capital, and we keep the focus on the health of the business and the people who make it work.
+
+Columns: Oakwood Growth Partners, Traditional Private Equity, Strategic Buyer
+
+Rows and text:
+
+Focus
+
+Oakwood: “Grow and modernize a small number of owner-led businesses.”
+
+Private Equity: “Scale multiple platforms and hit fund return targets.”
+
+Strategic Buyer: “Integrate your business into a larger corporate strategy.”
+
+Time Horizon
+
+Oakwood: “Flexible and long-term, driven by what’s right for the business.”
+
+Private Equity: “Defined fund timelines and exit windows.”
+
+Strategic Buyer: “Driven by corporate priorities and budget cycles.”
+
+Employees & Culture
+
+Oakwood: “Protect and strengthen the team that built the business.”
+
+Private Equity: “Efficiency and restructuring may come first.”
+
+Strategic Buyer: “Culture often absorbed into the parent company.”
+
+Owner’s Role
+
+Oakwood: “Several paths—from staying on and growing together to a clean exit.”
+
+Private Equity: “Often requires management rollover and aggressive performance targets.”
+
+Strategic Buyer: “Owner may be replaced or phased out quickly.”
+
+Decision-Making
+
+Oakwood: “Collaborative, transparent, and close to the ground.”
+
+Private Equity: “Board- and model-driven, often from a distance.”
+
+Strategic Buyer: “Decisions made within a large corporate structure.”
+
+Closing sentence under the grid:
+
+Oakwood is built for owners who want their life’s work to keep growing in capable, hands-on care.
+
+Reuse existing table/grid styling from the current app.
+
+5. How We Help Your Business Grow
+
+Take the current “Services / Expertise / What We Do” area and update its heading and copy.
+
+Section heading:
+
+How We Help Your Business Grow
+
+Intro paragraph:
+
+Before we talk about deal structures or equity, we focus on the work: understanding how your business operates today and where better systems, data, and digital tools can make a real difference.
+
+Use four cards/columns (reuse your existing card components) with this content:
+
+Card 1 – Modernizing Operations
+
+We help you tighten the day-to-day: clearer reporting, better KPIs, smarter pricing, and practical process improvements. The goal is a business that runs more smoothly, with fewer surprises and more confidence in the numbers.
+
+Card 2 – Digital Growth & Customer Acquisition
+
+We bring experience in SEO, paid media, conversion optimization, and customer journey design. That means more of the right customers finding you, and more of them turning into long-term relationships.
+
+Card 3 – Leadership & Strategy Support
+
+We act as a thought partner for you and your leadership team—on hiring, budgeting, strategic planning, and tough tradeoffs. You don’t have to carry every decision alone.
+
+Card 4 – Thoughtful Transitions
+
+Whether you want to stay in the business for years or gradually step back, we help design a transition that feels right for you, your family, and your team.
+
+Closing line under the cards:
+
+When growth or succession requires capital, we can layer in fair, straightforward equity around the plan you and we build together.
+
+6. Succession Options
+
+Update the existing succession/transition section to use this structure and content.
+
+Section heading:
+
+Succession Options for Owners
+
+Intro paragraph:
+
+There is no one right way to transition a business. Oakwood works with you to choose a path that matches your goals, your timeline, and your level of day-to-day involvement.
+
+Use three cards/columns:
+
+Option 1 – Stay On and Grow Together
+
+You remain actively involved in leadership and strategy.
+
+We partner with you to modernize operations and drive growth.
+
+Over time, we can plan a gradual step-back if and when you’re ready.
+
+Best for owners who still love the work but want a partner and some liquidity.
+
+Option 2 – Gradual Step-Back
+
+You stay on in a defined role for a set period of time.
+
+We take on more responsibility for day-to-day leadership as the business grows.
+
+Your transition timeline is agreed upon up front and revisited together.
+
+Best for owners who want to see the next chapter take shape before fully exiting.
+
+Option 3 – Clean Exit
+
+You transition out of the business more quickly after a defined handoff period.
+
+We step in to lead the business and support employees and customers.
+
+You stay in the loop as much—or as little—as you’d like after the transition.
+
+Best for owners ready to focus on retirement, other ventures, or family.
+
+Use existing card styling.
+
+7. Capital & Investors
+
+Find the current “Investors / Capital / Equity” section and replace its copy with:
+
+Section heading:
+
+Capital & Investor Partners
+
+Paragraph 1:
+
+Oakwood invests our own capital and, when needed, partners with a small group of trusted investors who share our long-term, people-first approach. This group includes self-funded entrepreneurs, independent sponsor investors, and operators who have built and led businesses themselves.
+
+Paragraph 2:
+
+Because these relationships are already in place, we can move with confidence and clarity when a great opportunity appears—without turning your business into a fundraising project.
+
+Short bullet list (use existing bullet styling):
+
+Capital that supports the agreed growth and transition plan.
+
+Flexible structures: minority or majority equity, depending on your goals.
+
+A small, aligned group of investors—not a large, anonymous fund.
+
+Keep any existing layout (cards/columns) but use this text.
+
+8. Contact Section
+
+Keep the current form styling, but update heading and copy.
+
+Section heading:
+
+Let’s Talk
+
+Intro paragraph:
+
+Whether you’re just starting to think about your next chapter or actively exploring options, we’re happy to be a sounding board. There’s no obligation and no pressure—just a straightforward conversation about your business, your goals, and how we might help.
+
+Form fields (reuse existing ones, but ensure labels):
+
+Name
+
+Email
+
+Company
+
+Role (Owner / Advisor / Broker / Other)
+
+Message (“Tell us a bit about your business or situation…”)
+
+Below the form, show:
+
+Prefer email? You can reach us at wes@oakwoodgrowthpartners.com
+.
+
+9. Footer
+
+Keep the existing footer styling; update the text to:
+
+Line 1:
+
+© Oakwood Growth Partners [CURRENT YEAR]. All rights reserved.
+
+Line 2 (tagline):
+
+Helping small and midsize businesses grow with modern operations, digital execution, and thoughtful transitions.
+
+10. Tone & Constraints
+
+Emphasize growth, operations, and owners’ goals first.
+
+Equity/capital should always be present but secondary—never the opening line of a section.
+
+Avoid heavy private equity jargon (IRR, platform, roll-up, etc.).
+
+Do not change core colors or typography unless necessary; just adjust content and section headings.
+
+Do not delete or recreate the project from scratch; only refactor and update the existing app to match this structure and copy.
