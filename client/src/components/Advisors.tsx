@@ -11,7 +11,7 @@ export default function Advisors() {
   };
 
   return (
-    <section id="advisors" className="py-24 bg-gray-50">
+    <section id="advisors" className="py-24 scroll-mt-28 bg-gray-50">
       <div className="container mx-auto px-6 md:px-12">
         <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
           <div className="p-8 md:p-12">

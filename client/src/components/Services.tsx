@@ -31,7 +31,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="what-we-do" className="py-24 bg-gray-50">
+    <section id="what-we-do" className="py-24 scroll-mt-28 bg-gray-50">
       <div className="container mx-auto px-6 md:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

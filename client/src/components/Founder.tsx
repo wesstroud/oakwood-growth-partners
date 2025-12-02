@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export default function Founder() {
   return (
-    <section id="founder" className="py-24 bg-white">
+    <section id="founder" className="py-24 scroll-mt-28 bg-white">
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
           <motion.div

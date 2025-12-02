@@ -3,7 +3,7 @@ import textureBg from "@assets/generated_images/subtle_abstract_background_textu
 
 export default function About() {
   return (
-    <section id="about" className="py-24 bg-white relative overflow-hidden">
+    <section id="about" className="py-24 scroll-mt-28 bg-white relative overflow-hidden">
       {/* Decorative texture for background accent */}
       <div className="absolute top-0 right-0 w-1/3 h-full opacity-[0.03] pointer-events-none">
         <img src={textureBg} className="w-full h-full object-cover" alt="" />

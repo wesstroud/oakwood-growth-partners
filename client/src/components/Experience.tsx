@@ -29,7 +29,7 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-24 bg-primary text-white relative overflow-hidden">
+    <section id="experience" className="py-24 scroll-mt-28 bg-primary text-white relative overflow-hidden">
       {/* Background accent */}
       <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"></div>
 

@@ -33,7 +33,7 @@ const options = [
 
 export default function Succession() {
   return (
-    <section id="succession" className="py-24 bg-white">
+    <section id="succession" className="py-24 scroll-mt-28 bg-white">
       <div className="container mx-auto px-6 md:px-12">
         <div className="mb-16 md:text-center max-w-3xl mx-auto">
           <h2 className="text-sm font-bold tracking-widest text-secondary uppercase mb-4">
