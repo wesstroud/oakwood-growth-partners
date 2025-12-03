@@ -1,0 +1,96 @@
+{/* Brands I've Helped Grow Section */}
+<section className="py-16 md:py-20 bg-background">
+  <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <FadeInSection>
+      <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-12 text-center" data-testid="text-brands-heading">Brands I've Helped Grow</h2>
+    </FadeInSection>
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 items-center justify-items-center mb-12">
+      <StaggeredItem index={0}>
+        <div className="w-36 h-20 flex items-center justify-center" data-testid="logo-red-ventures">
+          <img
+            src="https://wesstroud.s3.us-east-2.amazonaws.com/Red_Ventures_logo.svg"
+            alt="Red Ventures"
+            className="max-w-full max-h-full object-contain grayscale"
+          />
+        </div>
+      </StaggeredItem>
+      <StaggeredItem index={1}>
+        <div className="w-36 h-20 flex items-center justify-center" data-testid="logo-bankrate">
+          <img
+            src="https://wesstroud.s3.us-east-2.amazonaws.com/Bankrate-logo.svg"
+            alt="Bankrate"
+            className="max-w-full max-h-full object-contain grayscale"
+          />
+        </div>
+      </StaggeredItem>
+      <StaggeredItem index={2}>
+        <div className="w-36 h-20 flex items-center justify-center" data-testid="logo-conde-nast">
+          <img
+            src="https://wesstroud.s3.us-east-2.amazonaws.com/Cond%C3%A9_Nast_logo.svg.png"
+            alt="Condé Nast"
+            className="max-w-full max-h-full object-contain grayscale"
+          />
+        </div>
+      </StaggeredItem>
+      <StaggeredItem index={3}>
+        <div className="w-36 h-20 flex items-center justify-center" data-testid="logo-google">
+          <img
+            src="https://wesstroud.s3.us-east-2.amazonaws.com/ChatGPT+Image+Dec+2%2C+2025%2C+04_16_39+PM.png"
+            alt="Google"
+            className="max-w-full max-h-full object-contain grayscale"
+          />
+        </div>
+      </StaggeredItem>
+    </div>
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 items-start justify-items-center">
+      <StaggeredItem index={4}>
+        <div className="flex flex-col items-center text-center" data-testid="logo-jcsu">
+          <div className="w-36 h-20 flex items-center justify-center mb-2">
+            <img
+              src="https://wesstroud.s3.us-east-2.amazonaws.com/jcsu+blue+logo.png"
+              alt="Johnson C. Smith University"
+              className="max-w-full max-h-full object-contain grayscale"
+            />
+          </div>
+          <span className="text-sm text-muted-foreground">Part Time Instructor</span>
+        </div>
+      </StaggeredItem>
+      <StaggeredItem index={5}>
+        <div className="flex flex-col items-center text-center" data-testid="logo-shore">
+          <div className="w-36 h-20 flex items-center justify-center mb-2">
+            <img
+              src="https://wesstroud.s3.us-east-2.amazonaws.com/shore-mainlogo-bold-e1695931144383.png"
+              alt="Shore"
+              className="max-w-full max-h-full object-contain grayscale"
+            />
+          </div>
+          <span className="text-sm text-muted-foreground">Board Member</span>
+        </div>
+      </StaggeredItem>
+      <StaggeredItem index={6}>
+        <div className="flex flex-col items-center text-center" data-testid="logo-oakwood">
+          <div className="w-36 h-20 flex items-center justify-center mb-2">
+            <img
+              src="https://wesstroud.s3.us-east-2.amazonaws.com/462488891_3931119293832745_1366968729084316880_n.jfif"
+              alt="Oakwood Outfitters"
+              className="max-w-full max-h-full object-contain grayscale"
+            />
+          </div>
+          <span className="text-sm text-muted-foreground">Founder</span>
+        </div>
+      </StaggeredItem>
+      <StaggeredItem index={7}>
+        <div className="flex flex-col items-center text-center" data-testid="logo-gre-insider">
+          <div className="w-36 h-20 flex items-center justify-center mb-2">
+            <img
+              src="https://wesstroud.s3.us-east-2.amazonaws.com/gre-insider-logo.png"
+              alt="GRE Insider"
+              className="max-w-full max-h-full object-contain grayscale"
+            />
+          </div>
+          <span className="text-sm text-muted-foreground">Founder</span>
+        </div>
+      </StaggeredItem>
+    </div>
+  </div>
+</section>
