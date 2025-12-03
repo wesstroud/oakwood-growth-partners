@@ -6,6 +6,7 @@ import HowWeHelp from "@/components/HowWeHelp";
 import Succession from "@/components/Succession";
 import Capital from "@/components/Capital";
 import Founder from "@/components/Founder";
+import Brands from "@/components/Brands";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -21,6 +22,7 @@ export default function Home() {
         <Succession />
         <Capital />
         <Founder />
+        <Brands />
         <Contact />
       </main>
       <Footer />
