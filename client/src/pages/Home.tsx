@@ -5,6 +5,7 @@ import WhyOakwood from "@/components/WhyOakwood";
 import HowWeHelp from "@/components/HowWeHelp";
 import Succession from "@/components/Succession";
 import Capital from "@/components/Capital";
+import Founder from "@/components/Founder";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -19,6 +20,7 @@ export default function Home() {
         <HowWeHelp />
         <Succession />
         <Capital />
+        <Founder />
         <Contact />
       </main>
       <Footer />
