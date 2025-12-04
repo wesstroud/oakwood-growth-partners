@@ -78,8 +78,56 @@ export default function TreeCare() {
           </div>
         </section>
 
-        {/* Why I'm Excited About Tree Care */}
+        {/* My Tree Care Story */}
         <section className="py-16 md:py-20 bg-gray-50">
+          <div className="container mx-auto px-6 md:px-12">
+            <div className="max-w-5xl mx-auto">
+              <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-8 font-heading">
+                My Introduction to Tree Care
+              </motion.h2>
+              
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div className="space-y-6">
+                  <motion.div 
+                    {...fadeIn}
+                    className="bg-white rounded-xl p-6 border-l-4 border-secondary"
+                  >
+                    <p className="text-gray-600 leading-relaxed">
+                      A few years ago, my wife and I bought a home with a massive oak tree dominating the backyard — the kind that makes you stop immediately and say, "Oh my gosh, look at that tree." It was a beautiful, towering canopy that shaded the entire yard, kept our house noticeably cooler in the summer, and became a huge part of the character of the home.
+                    </p>
+                  </motion.div>
+                  
+                  <motion.div 
+                    {...fadeIn}
+                    className="bg-white rounded-xl p-6 border-l-4 border-primary"
+                  >
+                    <p className="text-gray-600 leading-relaxed">
+                      But with a tree that size also came a different feeling: constant responsibility. I was always wondering if it was healthy, whether it needed pruning, if a big storm could put stress on it, and how to make sure it had the water and care it needed to thrive for decades. That firsthand experience was one of the earliest sparks for my interest in the tree care industry — the realization that homeowners deeply value their trees, rely on professionals to keep them safe, and want long-term confidence rather than one-off fixes.
+                    </p>
+                  </motion.div>
+                </div>
+
+                <motion.div
+                  {...fadeIn}
+                  className="relative"
+                >
+                  <div className="absolute inset-0 bg-primary/10 translate-x-3 translate-y-3 rounded-xl -z-10" />
+                  <img
+                    src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/backyard-oak-tree.jpg"
+                    alt="Massive oak tree in backyard"
+                    className="w-full rounded-xl shadow-lg object-cover aspect-[4/3]"
+                  />
+                  <p className="text-sm text-gray-500 mt-3 text-center italic">
+                    The oak tree that started it all
+                  </p>
+                </motion.div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Why I'm Excited About Tree Care */}
+        <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
             <div className="max-w-5xl mx-auto">
               <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-4 font-heading text-center">
