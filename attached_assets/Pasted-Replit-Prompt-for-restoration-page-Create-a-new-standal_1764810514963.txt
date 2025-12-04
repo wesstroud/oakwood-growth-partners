@@ -1,0 +1,169 @@
+Replit Prompt (for /restoration page)
+
+Create a new standalone page at the route /restoration.
+
+Do not add this page to the site navigation.
+
+Do not link to it from any other page.
+
+It should use the existing site layout, typography, and components so it feels consistent with the rest of the site.
+
+I will share this page only via direct URL in emails to brokers and business owners.
+
+Use the following content and structure:
+
+Page Title:
+Restoration Services — Industry Focus
+
+Hero / Top Section Heading:
+Restoration Services — Industry Focus
+
+Subheading (optional):
+A focused overview for business owners and brokers
+
+Section 1: My Introduction to the Restoration Industry
+
+Heading:
+My Introduction to the Restoration Industry
+
+Body copy:
+My interest in restoration began in 2023 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.
+
+Being on the customer side made a strong impression — the urgency, the confusion, and how dependent homeowners are on responsive, trustworthy professionals in moments like that. That experience sparked a long-term curiosity about the restoration industry and how great operators create stability and reassurance for homeowners.
+
+Section 2: Background & Why I’m Focused on This Industry
+
+Heading:
+Background & Why I’m Focused on This Industry
+
+Body copy:
+Professionally, my background is in digital customer acquisition — SEO, paid media, customer experience, and building brands that consistently show up when customers need help. I’ve spent the last several years working in the real estate, mortgage, and home equity categories (including on Bankrate), and I’m also a licensed real estate agent in North Carolina.
+
+Because of that, I’ve developed a deep understanding of:
+
+How homeowners search for urgent home services
+
+What drives trust and referrals
+
+How to build repeatable demand in competitive, time-sensitive categories
+
+This blends naturally with restoration, where:
+
+Local visibility
+
+Strong referral relationships
+
+Fast, transparent communication
+
+are the core of the business.
+
+My goal is to acquire and operate a restoration company in the Southeast and bring an additional layer of digital, operational, and partnership-driven growth — while keeping the company’s culture, people, and processes intact.
+
+Section 3: A Modern, Relationship-Driven Restoration Approach
+
+Heading:
+A Modern, Relationship-Driven Restoration Approach
+
+Body copy intro:
+If given the opportunity to own and operate a company, my focus is on strengthening what already works while adding specific capabilities that tend to produce outsized results in this industry:
+
+Subheading: Deepening Referral Networks
+Restoration is powered by relationships. I plan to expand and formalize partnerships with:
+
+Insurance adjusters
+
+Real estate agents
+
+HVAC technicians
+
+Plumbers
+
+Property managers
+
+These relationships drive predictable, high-quality deal flow and reinforce brand strength in the market.
+
+Subheading: Enhancing Digital Visibility
+Many restoration companies win or lose business based on how they appear online during urgent situations. My experience in digital marketing allows me to:
+
+Improve local search visibility
+
+Strengthen the company’s online reputation
+
+Build a consistent inbound pipeline
+
+This pairs well with referral-driven growth to create balanced demand sources.
+
+Subheading: Improving Customer Communication
+Homeowners care deeply about responsiveness and clarity. I intend to build on existing processes by:
+
+Tightening response time
+
+Simplifying communication touchpoints
+
+Making documentation easier for customers and adjusters
+
+These improvements reduce friction and drive more repeat and referral business.
+
+Section 4: Complementary Services That Strengthen Core Restoration Work
+
+Heading:
+Complementary Services That Strengthen Core Restoration Work
+
+Body copy:
+To be clear — I am not looking to over-diversify or take the company in unrelated directions. But there are a few natural extensions that fit squarely within the restoration workflow and can help even out seasonality or expand customer lifetime value:
+
+Logical adjacencies include:
+
+Air duct cleaning
+
+Dryer vent cleaning
+
+Indoor air quality solutions (filters, purification, moisture control)
+
+These services:
+
+Fit naturally with mold, water, and fire jobs
+
+Use similar equipment and skillsets
+
+Deepen the company’s connection to homeowners
+
+Create recurring or seasonal touchpoints
+
+This is not about changing the business — it's about strengthening what already works.
+
+Section 5: A Focus on Long-Term Homeowner Relationships
+
+Heading:
+A Focus on Long-Term Homeowner Relationships
+
+Body copy:
+One area I’m interested in building upon is homeowner education and prevention. Offering simple, seasonal guidance — such as freeze-prep checklists, moisture control tips, and leak-prevention reminders — helps homeowners avoid costly damage and reinforces the company as a trusted partner.
+
+This type of engagement:
+
+Keeps the brand top-of-mind
+
+Builds trust before emergencies happen
+
+Leads to more inbound calls and referrals
+
+It’s a light-touch program that supports the existing business rather than adding complexity.
+
+Section 6: My Goal with This Page
+
+Heading:
+My Goal with This Page
+
+Body copy:
+This page is meant to provide brokers and owners with a clear view of why I’m pursuing acquisition in restoration, how my background aligns with the industry, and how I think about continuity and growth.
+
+I have deep respect for founders and operators in this space, and my intention is to build on the legacy they’ve created — not overhaul it.
+
+Tone & Style Notes:
+
+Tone: professional but personal; founder-led; confident without hype.
+
+Use clear headings and short paragraphs for easy scanning.
+
+No navigation links to this page; accessible only via direct URL at /restoration.
