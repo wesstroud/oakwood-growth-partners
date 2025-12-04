@@ -55,27 +55,44 @@ export default function Restoration() {
         {/* Section 1: My Introduction */}
         <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
-            <div className="max-w-4xl mx-auto">
+            <div className="max-w-5xl mx-auto">
               <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-8 font-heading">
                 My Introduction to the Restoration Industry
               </motion.h2>
               
-              <div className="grid md:grid-cols-2 gap-8">
-                <motion.div 
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div className="space-y-6">
+                  <motion.div 
+                    {...fadeIn}
+                    className="bg-gray-50 rounded-xl p-6 border-l-4 border-secondary"
+                  >
+                    <p className="text-gray-600 leading-relaxed">
+                      My interest in restoration began in 2023 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.
+                    </p>
+                  </motion.div>
+                  
+                  <motion.div 
+                    {...fadeIn}
+                    className="bg-gray-50 rounded-xl p-6 border-l-4 border-primary"
+                  >
+                    <p className="text-gray-600 leading-relaxed">
+                      Being on the customer side made a strong impression — the urgency, the confusion, and how dependent homeowners are on responsive, trustworthy professionals. That experience sparked my curiosity about how great operators create stability and reassurance for homeowners.
+                    </p>
+                  </motion.div>
+                </div>
+
+                <motion.div
                   {...fadeIn}
-                  className="bg-gray-50 rounded-xl p-6 border-l-4 border-secondary"
+                  className="relative"
                 >
-                  <p className="text-gray-600 leading-relaxed">
-                    My interest in restoration began in 2023 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.
-                  </p>
-                </motion.div>
-                
-                <motion.div 
-                  {...fadeIn}
-                  className="bg-gray-50 rounded-xl p-6 border-l-4 border-primary"
-                >
-                  <p className="text-gray-600 leading-relaxed">
-                    Being on the customer side made a strong impression — the urgency, the confusion, and how dependent homeowners are on responsive, trustworthy professionals. That experience sparked my curiosity about how great operators create stability and reassurance for homeowners.
+                  <div className="absolute inset-0 bg-primary/10 translate-x-3 translate-y-3 rounded-xl -z-10" />
+                  <img
+                    src="https://oakwoodgrowthpartners.s3.us-east-2.amazonaws.com/ceiling-collapse.jpg"
+                    alt="Water damage from burst pipe causing ceiling collapse"
+                    className="w-full rounded-xl shadow-lg object-cover aspect-[4/3]"
+                  />
+                  <p className="text-sm text-gray-500 mt-3 text-center italic">
+                    The ceiling collapse that started it all — January 2023
                   </p>
                 </motion.div>
               </div>
