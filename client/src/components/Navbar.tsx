@@ -2,10 +2,12 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { useLocation } from "wouter";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [location] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,11 +25,16 @@ export default function Navbar() {
     { name: "Capital & Investors", href: "#capital" },
   ];
 
-  const scrollToSection = (href: string) => {
+  const navigateToSection = (href: string) => {
     setIsMobileMenuOpen(false);
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+    
+    if (location === "/") {
+      const element = document.querySelector(href);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    } else {
+      window.location.href = "/" + href;
     }
   };
 
@@ -42,7 +49,7 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
         <a
-          href="#"
+          href="/"
           className="block transition-opacity hover:opacity-80"
         >
           <img 
@@ -57,14 +64,14 @@ export default function Navbar() {
           {navLinks.map((link) => (
             <button
               key={link.name}
-              onClick={() => scrollToSection(link.href)}
+              onClick={() => navigateToSection(link.href)}
               className="text-sm font-medium text-gray-600 hover:text-primary transition-colors"
             >
               {link.name}
             </button>
           ))}
           <Button
-            onClick={() => scrollToSection("#contact")}
+            onClick={() => navigateToSection("#contact")}
             className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 font-medium"
           >
             Contact
@@ -86,14 +93,14 @@ export default function Navbar() {
           {navLinks.map((link) => (
             <button
               key={link.name}
-              onClick={() => scrollToSection(link.href)}
+              onClick={() => navigateToSection(link.href)}
               className="text-left text-lg font-medium text-gray-600 hover:text-primary py-2 border-b border-gray-50 last:border-0"
             >
               {link.name}
             </button>
           ))}
           <Button
-            onClick={() => scrollToSection("#contact")}
+            onClick={() => navigateToSection("#contact")}
             className="w-full mt-4 bg-primary text-white py-6 text-lg"
           >
             Contact
