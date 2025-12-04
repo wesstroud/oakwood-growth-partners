@@ -58,26 +58,6 @@ export default function TreeCare() {
           </div>
         </section>
 
-        {/* Intro Section */}
-        <section className="py-16 md:py-20 bg-white">
-          <div className="container mx-auto px-6 md:px-12">
-            <div className="max-w-4xl mx-auto">
-              <motion.div {...fadeIn} className="grid md:grid-cols-2 gap-8">
-                <div className="bg-gray-50 rounded-xl p-6 border-l-4 border-primary">
-                  <p className="text-gray-600 leading-relaxed">
-                    Oakwood Growth Partners is my vehicle to acquire and operate one great small business for the long term. I'm particularly excited about the tree care industry — especially well-run, safety-focused businesses serving residential and light commercial customers in growing markets.
-                  </p>
-                </div>
-                <div className="bg-gray-50 rounded-xl p-6 border-l-4 border-secondary">
-                  <p className="text-gray-600 leading-relaxed">
-                    My name is Wes Stroud. I'm originally from North Carolina and have spent most of my career helping customers make high-stakes decisions online — things like mortgages, home equity, and other large financial products. Now, I'm looking to take that experience and apply it to a local service business I can grow for decades.
-                  </p>
-                </div>
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
         {/* My Tree Care Story */}
         <section className="py-16 md:py-20 bg-gray-50">
           <div className="container mx-auto px-6 md:px-12">
