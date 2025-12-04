@@ -89,9 +89,7 @@ export default function Restoration() {
                     alt="Water damage from burst pipe causing ceiling collapse"
                     className="w-full rounded-xl shadow-lg object-cover aspect-[4/3]"
                   />
-                  <p className="text-sm text-gray-500 mt-3 text-center italic">
-                    The ceiling collapse that started it all — January 2023
-                  </p>
+                  <p className="text-sm text-gray-500 mt-3 text-center italic">The ceiling collapse that started it all — January 2022</p>
                 </motion.div>
               </div>
             </div>
