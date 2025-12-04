@@ -1,0 +1,151 @@
+Create a new, standalone page in my existing Oakwood Growth Partners site for an industry focus on tree care. Do not change the homepage, navigation, or existing routes. Just add a new route at /tree-care that I can link to directly from emails. Do not add this page to the site’s navigation.
+
+Technical / design requirements:
+
+Use the existing global layout, header/footer, typography, and color system already in the app so this page feels fully on-brand.
+
+Make the page responsive and easy to read on both desktop and mobile.
+
+Use semantic HTML sections with clear headings, short paragraphs, and a few bulleted lists where helpful.
+
+No forms or complex interactions are needed — just clean, static, informational content.
+
+On the new /tree-care page, include the following content and structure, written in a clear, broker- and owner-friendly tone. You can lightly adjust wording for flow, but keep the meaning and key points:
+
+H1: Tree Care Industry Focus
+
+Subheading / Intro Paragraph
+
+Oakwood Growth Partners is my vehicle to acquire and operate one great small business for the long term. I’m particularly excited about the tree care industry — especially well-run, safety-focused businesses serving residential and light commercial customers in growing markets.
+
+My name is Wes Stroud. I’m originally from North Carolina and have spent most of my career helping customers make high-stakes decisions online — things like mortgages, home equity, and other large financial products. Now, I’m looking to take that experience and apply it to a local service business I can grow for decades.
+
+Section: Why I’m Excited About Tree Care
+
+Tree care checks a lot of boxes for me as both an operator and a long-term owner:
+
+Essential service: Trees aren’t going away. Storms, aging trees, and safety concerns make professional tree care a “must have,” not a “nice to have.”
+
+High-trust, high-ticket work: Customers are making big decisions that impact their home, their family’s safety, and their wallet — very similar to my prior work in mortgages.
+
+Strong market dynamics: In many markets, there’s steady demand driven by population growth, mature tree stock, and more extreme weather events.
+
+Opportunities for differentiation: Many great operators are busy working in the business. There’s often room to stand out on digital presence, customer experience, consistent branding, and proactive communication.
+
+I’m not looking to be a “quick flipper” or build a massive roll-up. I’m looking for one great company to steward, invest in, and grow.
+
+Section: How My Background Translates to Tree Care
+
+Before Oakwood Growth Partners, my career centered on digital customer acquisition and operations for high-ticket, “lumpy” products:
+
+Led SEO, growth, and product work for mortgage and home-equity businesses, where demand is cyclical and every lead matters.
+
+Built and optimized online funnels that helped anxious, first-time customers understand their options and feel confident moving forward.
+
+Worked with sales and operations teams to route leads efficiently, prioritize high-value opportunities, and measure performance.
+
+Tree care has a very similar shape:
+
+Jobs are often high-ticket and time-sensitive (storm damage, hazardous removals, clearance near homes and driveways).
+
+Customers need to quickly find, trust, and select a provider.
+
+The business can be meaningfully improved by better lead handling, scheduling, and communication — not just more trucks or more ads.
+
+My goal is to pair a strong existing tree care operation with a modern, disciplined approach to digital marketing and operations so that the business can grow without losing what already makes it special.
+
+Section: What I Look For in a Tree Care Business
+
+For brokers and owners, here’s what I’m most interested in:
+
+Service focus
+
+Residential and light commercial tree care (removals, pruning, stump grinding, plant health care).
+
+Strong reputation for safety, professionalism, and showing up when promised.
+
+Team
+
+A core team that wants to stay: climbers, crew leads, and ideally at least one ISA-certified arborist.
+
+An owner who cares about the crew and wants to see them well taken care of after a transition.
+
+Financial profile
+
+Consistent revenue and cash flow (exact size is flexible).
+
+A meaningful portion of work from repeat customers, referrals, or established relationships with HOAs, property managers, or commercial accounts.
+
+Reputation
+
+Solid reviews and word-of-mouth in the local market.
+
+Pride in quality and safety, even if the online presence hasn’t kept up.
+
+I’m flexible on exact size and geography, with a natural affinity for the Southeast and growing metro areas.
+
+Section: How I’d Grow a Tree Care Company
+
+My focus is on sustainable, people-friendly growth, not squeezing every dollar in the short term. Some of the levers I’m excited to pull:
+
+Improve digital presence
+
+Modern, clear website that explains services, process, and safety standards.
+
+Strong Google Business Profile, reviews strategy, and local search coverage.
+
+Fast, thoughtful responses to inbound calls, web forms, and messages.
+
+Better lead handling & scheduling
+
+Simple systems to prioritize high-value and time-sensitive jobs.
+
+More efficient routing so crews spend more time working and less time driving.
+
+Clear expectations for customers: pricing ranges, timelines, and follow-up.
+
+Introduce recurring offerings where appropriate
+
+Annual or semi-annual tree health and safety inspections.
+
+Plant Health Care (PHC) programs for disease and pest management.
+
+Storm-readiness and “priority response” programs for certain customers or HOAs.
+
+Invest in the team & equipment
+
+Continued training and certifications for crew members.
+
+Keeping equipment safe, reliable, and productive.
+
+Creating a culture where people are proud of the work they do and the company they’re part of.
+
+The goal is a business that’s more stable, safer, and more valuable over time — for employees, customers, and any future stakeholders.
+
+Section: What This Means for Owners & Teams
+
+For an owner considering a transition:
+
+I’m looking for one company to run, not a portfolio of many.
+
+I care deeply about honoring the legacy you’ve built—your reputation, your relationships, and your people.
+
+I’m open to flexible deal structures and creative ways to keep you involved if that’s of interest (advisory, phased transition, or other setups).
+
+For the team:
+
+I want to build a place where good people can build long careers, not just have a job until the next storm.
+
+I believe in clear communication, fair pay, investment in safety, and opportunities to grow into new roles over time.
+
+Section: Interested in Talking?
+
+If you’re a broker representing a tree care company, or an owner curious about what a transition might look like, I’d be happy to connect.
+
+You can reach me directly at:
+
+Wes Stroud
+Owner, Oakwood Growth Partners
+wes@oakwoodgrowthpartners.com
+
+Use this content as the full body of the /tree-care page, formatted with headings, paragraphs, and bullet points as described. Remember: keep the design consistent with the rest of the site, don’t add this page to the navigation, and ensure it looks clean and professional on both desktop and mobile.
