@@ -66,9 +66,7 @@ export default function Restoration() {
                     {...fadeIn}
                     className="bg-gray-50 rounded-xl p-6 border-l-4 border-secondary"
                   >
-                    <p className="text-gray-600 leading-relaxed">
-                      My interest in restoration began in 2023 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.
-                    </p>
+                    <p className="text-gray-600 leading-relaxed">My interest in restoration began in 2022 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.</p>
                   </motion.div>
                   
                   <motion.div 
