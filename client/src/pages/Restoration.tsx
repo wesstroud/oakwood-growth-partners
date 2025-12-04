@@ -1,12 +1,39 @@
 import { motion } from "framer-motion";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { 
+  Users, 
+  Search, 
+  MessageSquare, 
+  Droplets, 
+  Wind, 
+  Shield,
+  Home,
+  Handshake,
+  TrendingUp,
+  Phone,
+  FileCheck,
+  Clock
+} from "lucide-react";
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true },
   transition: { duration: 0.6 },
+};
+
+const staggerContainer = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { staggerChildren: 0.1 },
+  },
+};
+
+const staggerItem = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0 },
 };
 
 export default function Restoration() {
@@ -18,12 +45,9 @@ export default function Restoration() {
         <section className="pt-32 pb-16 bg-primary">
           <div className="container mx-auto px-6 md:px-12">
             <motion.div {...fadeIn} className="max-w-4xl">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 font-heading">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight font-heading">
                 Restoration Services — Industry Focus
               </h1>
-              <p className="text-xl text-white/80">
-                A focused overview for business owners and brokers
-              </p>
             </motion.div>
           </div>
         </section>
@@ -31,192 +55,314 @@ export default function Restoration() {
         {/* Section 1: My Introduction */}
         <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
-            <motion.div {...fadeIn} className="max-w-3xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 font-heading">
+            <div className="max-w-4xl mx-auto">
+              <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-8 font-heading">
                 My Introduction to the Restoration Industry
-              </h2>
-              <div className="prose prose-lg text-gray-600 space-y-4">
-                <p>
-                  My interest in restoration began in 2023 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.
-                </p>
-                <p>
-                  Being on the customer side made a strong impression — the urgency, the confusion, and how dependent homeowners are on responsive, trustworthy professionals in moments like that. That experience sparked a long-term curiosity about the restoration industry and how great operators create stability and reassurance for homeowners.
-                </p>
+              </motion.h2>
+              
+              <div className="grid md:grid-cols-2 gap-8">
+                <motion.div 
+                  {...fadeIn}
+                  className="bg-gray-50 rounded-xl p-6 border-l-4 border-secondary"
+                >
+                  <p className="text-gray-600 leading-relaxed">
+                    My interest in restoration began in 2023 when freezing weather caused a pipe to burst in my townhouse, collapsing part of the ceiling. It was my first real exposure to water damage and remediation.
+                  </p>
+                </motion.div>
+                
+                <motion.div 
+                  {...fadeIn}
+                  className="bg-gray-50 rounded-xl p-6 border-l-4 border-primary"
+                >
+                  <p className="text-gray-600 leading-relaxed">
+                    Being on the customer side made a strong impression — the urgency, the confusion, and how dependent homeowners are on responsive, trustworthy professionals. That experience sparked my curiosity about how great operators create stability and reassurance for homeowners.
+                  </p>
+                </motion.div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 
         {/* Section 2: Background */}
         <section className="py-16 md:py-20 bg-gray-50">
           <div className="container mx-auto px-6 md:px-12">
-            <motion.div {...fadeIn} className="max-w-3xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 font-heading">
+            <div className="max-w-4xl mx-auto">
+              <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-4 font-heading">
                 Background & Why I'm Focused on This Industry
-              </h2>
-              <div className="prose prose-lg text-gray-600 space-y-4">
-                <p>
-                  Professionally, my background is in digital customer acquisition — SEO, paid media, customer experience, and building brands that consistently show up when customers need help. I've spent the last several years working in the real estate, mortgage, and home equity categories (including on Bankrate), and I'm also a licensed real estate agent in North Carolina.
-                </p>
-                <p>Because of that, I've developed a deep understanding of:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>How homeowners search for urgent home services</li>
-                  <li>What drives trust and referrals</li>
-                  <li>How to build repeatable demand in competitive, time-sensitive categories</li>
-                </ul>
-                <p>This blends naturally with restoration, where:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Local visibility</li>
-                  <li>Strong referral relationships</li>
-                  <li>Fast, transparent communication</li>
-                </ul>
-                <p>are the core of the business.</p>
-                <p>
-                  My goal is to acquire and operate a restoration company in the Southeast and bring an additional layer of digital, operational, and partnership-driven growth — while keeping the company's culture, people, and processes intact.
-                </p>
+              </motion.h2>
+              
+              <motion.p {...fadeIn} className="text-gray-600 text-lg mb-10 max-w-3xl">
+                My background is in digital customer acquisition — SEO, paid media, customer experience, and building brands that show up when customers need help. I've worked in real estate, mortgage, and home equity (including Bankrate), and I'm a licensed real estate agent in North Carolina.
+              </motion.p>
+
+              <div className="grid md:grid-cols-2 gap-8 mb-10">
+                <motion.div
+                  variants={staggerContainer}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  className="bg-white rounded-xl p-6 shadow-sm"
+                >
+                  <h3 className="font-semibold text-primary mb-4 text-lg">What I've Learned</h3>
+                  <div className="space-y-3">
+                    {[
+                      { icon: Search, text: "How homeowners search for urgent home services" },
+                      { icon: Handshake, text: "What drives trust and referrals" },
+                      { icon: TrendingUp, text: "How to build repeatable demand in competitive categories" },
+                    ].map((item, i) => (
+                      <motion.div key={i} variants={staggerItem} className="flex items-start gap-3">
+                        <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                          <item.icon className="w-4 h-4 text-primary" />
+                        </div>
+                        <span className="text-gray-600">{item.text}</span>
+                      </motion.div>
+                    ))}
+                  </div>
+                </motion.div>
+
+                <motion.div
+                  variants={staggerContainer}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  className="bg-white rounded-xl p-6 shadow-sm"
+                >
+                  <h3 className="font-semibold text-primary mb-4 text-lg">Core of Restoration</h3>
+                  <div className="space-y-3">
+                    {[
+                      { icon: Search, text: "Local visibility" },
+                      { icon: Users, text: "Strong referral relationships" },
+                      { icon: MessageSquare, text: "Fast, transparent communication" },
+                    ].map((item, i) => (
+                      <motion.div key={i} variants={staggerItem} className="flex items-start gap-3">
+                        <div className="w-8 h-8 rounded-lg bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                          <item.icon className="w-4 h-4 text-secondary" />
+                        </div>
+                        <span className="text-gray-600">{item.text}</span>
+                      </motion.div>
+                    ))}
+                  </div>
+                </motion.div>
               </div>
-            </motion.div>
+
+              <motion.div 
+                {...fadeIn}
+                className="bg-primary/5 rounded-xl p-6 border border-primary/10"
+              >
+                <p className="text-gray-700 text-lg font-medium">
+                  My goal is to acquire and operate a restoration company in the Southeast — bringing digital, operational, and partnership-driven growth while keeping the company's culture, people, and processes intact.
+                </p>
+              </motion.div>
+            </div>
           </div>
         </section>
 
         {/* Section 3: Modern Approach */}
         <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
-            <motion.div {...fadeIn} className="max-w-3xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 font-heading">
-                A Modern, Relationship-Driven Restoration Approach
-              </h2>
-              <div className="prose prose-lg text-gray-600 space-y-6">
-                <p>
-                  If given the opportunity to own and operate a company, my focus is on strengthening what already works while adding specific capabilities that tend to produce outsized results in this industry:
-                </p>
+            <div className="max-w-5xl mx-auto">
+              <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-4 font-heading text-center">
+                A Modern, Relationship-Driven Approach
+              </motion.h2>
+              <motion.p {...fadeIn} className="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+                My focus is on strengthening what already works while adding capabilities that produce outsized results:
+              </motion.p>
 
-                <div className="space-y-8 mt-8">
-                  <div>
-                    <h3 className="text-xl font-semibold text-primary mb-3">Deepening Referral Networks</h3>
-                    <p>
-                      Restoration is powered by relationships. I plan to expand and formalize partnerships with:
-                    </p>
-                    <ul className="list-disc pl-6 space-y-1 mt-2">
-                      <li>Insurance adjusters</li>
-                      <li>Real estate agents</li>
-                      <li>HVAC technicians</li>
-                      <li>Plumbers</li>
-                      <li>Property managers</li>
-                    </ul>
-                    <p className="mt-3">
-                      These relationships drive predictable, high-quality deal flow and reinforce brand strength in the market.
-                    </p>
+              <motion.div
+                variants={staggerContainer}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                className="grid md:grid-cols-3 gap-6"
+              >
+                {/* Card 1: Referral Networks */}
+                <motion.div variants={staggerItem} className="bg-gray-50 rounded-xl p-6 hover:shadow-md transition-shadow">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+                    <Users className="w-6 h-6 text-primary" />
                   </div>
+                  <h3 className="text-lg font-semibold text-primary mb-3">Deepening Referral Networks</h3>
+                  <p className="text-gray-600 text-sm mb-4">
+                    Restoration is powered by relationships. I plan to expand partnerships with:
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {["Insurance adjusters", "Real estate agents", "HVAC techs", "Plumbers", "Property managers"].map((partner) => (
+                      <span key={partner} className="text-xs bg-white px-3 py-1 rounded-full text-gray-600 border">
+                        {partner}
+                      </span>
+                    ))}
+                  </div>
+                </motion.div>
 
-                  <div>
-                    <h3 className="text-xl font-semibold text-primary mb-3">Enhancing Digital Visibility</h3>
-                    <p>
-                      Many restoration companies win or lose business based on how they appear online during urgent situations. My experience in digital marketing allows me to:
-                    </p>
-                    <ul className="list-disc pl-6 space-y-1 mt-2">
-                      <li>Improve local search visibility</li>
-                      <li>Strengthen the company's online reputation</li>
-                      <li>Build a consistent inbound pipeline</li>
-                    </ul>
-                    <p className="mt-3">
-                      This pairs well with referral-driven growth to create balanced demand sources.
-                    </p>
+                {/* Card 2: Digital Visibility */}
+                <motion.div variants={staggerItem} className="bg-gray-50 rounded-xl p-6 hover:shadow-md transition-shadow">
+                  <div className="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center mb-4">
+                    <Search className="w-6 h-6 text-secondary" />
                   </div>
+                  <h3 className="text-lg font-semibold text-primary mb-3">Enhancing Digital Visibility</h3>
+                  <p className="text-gray-600 text-sm mb-4">
+                    Companies win or lose based on how they appear online during urgent situations. I can:
+                  </p>
+                  <div className="space-y-2">
+                    {["Improve local search visibility", "Strengthen online reputation", "Build consistent inbound pipeline"].map((item) => (
+                      <div key={item} className="flex items-center gap-2 text-sm text-gray-600">
+                        <div className="w-1.5 h-1.5 rounded-full bg-secondary" />
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
 
-                  <div>
-                    <h3 className="text-xl font-semibold text-primary mb-3">Improving Customer Communication</h3>
-                    <p>
-                      Homeowners care deeply about responsiveness and clarity. I intend to build on existing processes by:
-                    </p>
-                    <ul className="list-disc pl-6 space-y-1 mt-2">
-                      <li>Tightening response time</li>
-                      <li>Simplifying communication touchpoints</li>
-                      <li>Making documentation easier for customers and adjusters</li>
-                    </ul>
-                    <p className="mt-3">
-                      These improvements reduce friction and drive more repeat and referral business.
-                    </p>
+                {/* Card 3: Customer Communication */}
+                <motion.div variants={staggerItem} className="bg-gray-50 rounded-xl p-6 hover:shadow-md transition-shadow">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+                    <MessageSquare className="w-6 h-6 text-primary" />
                   </div>
-                </div>
-              </div>
-            </motion.div>
+                  <h3 className="text-lg font-semibold text-primary mb-3">Improving Communication</h3>
+                  <p className="text-gray-600 text-sm mb-4">
+                    Homeowners care deeply about responsiveness and clarity:
+                  </p>
+                  <div className="space-y-3">
+                    {[
+                      { icon: Clock, text: "Tighter response times" },
+                      { icon: Phone, text: "Simpler touchpoints" },
+                      { icon: FileCheck, text: "Easier documentation" },
+                    ].map((item) => (
+                      <div key={item.text} className="flex items-center gap-2 text-sm text-gray-600">
+                        <item.icon className="w-4 h-4 text-primary/60" />
+                        {item.text}
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
+              </motion.div>
+            </div>
           </div>
         </section>
 
         {/* Section 4: Complementary Services */}
         <section className="py-16 md:py-20 bg-gray-50">
           <div className="container mx-auto px-6 md:px-12">
-            <motion.div {...fadeIn} className="max-w-3xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 font-heading">
-                Complementary Services That Strengthen Core Restoration Work
-              </h2>
-              <div className="prose prose-lg text-gray-600 space-y-4">
-                <p>
-                  To be clear — I am not looking to over-diversify or take the company in unrelated directions. But there are a few natural extensions that fit squarely within the restoration workflow and can help even out seasonality or expand customer lifetime value:
-                </p>
-                <p className="font-medium text-gray-700">Logical adjacencies include:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Air duct cleaning</li>
-                  <li>Dryer vent cleaning</li>
-                  <li>Indoor air quality solutions (filters, purification, moisture control)</li>
-                </ul>
-                <p>These services:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Fit naturally with mold, water, and fire jobs</li>
-                  <li>Use similar equipment and skillsets</li>
-                  <li>Deepen the company's connection to homeowners</li>
-                  <li>Create recurring or seasonal touchpoints</li>
-                </ul>
-                <p className="font-medium text-gray-700 mt-4">
-                  This is not about changing the business — it's about strengthening what already works.
-                </p>
+            <div className="max-w-4xl mx-auto">
+              <motion.h2 {...fadeIn} className="text-2xl md:text-3xl font-bold text-primary mb-4 font-heading">
+                Complementary Services
+              </motion.h2>
+              <motion.p {...fadeIn} className="text-gray-600 mb-10">
+                I'm not looking to over-diversify. But a few natural extensions fit within the restoration workflow and help even out seasonality:
+              </motion.p>
+
+              <div className="grid md:grid-cols-2 gap-8">
+                <motion.div
+                  variants={staggerContainer}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  className="space-y-4"
+                >
+                  <h3 className="font-semibold text-gray-700">Logical Adjacencies</h3>
+                  {[
+                    { icon: Wind, text: "Air duct cleaning" },
+                    { icon: Droplets, text: "Dryer vent cleaning" },
+                    { icon: Shield, text: "Indoor air quality solutions" },
+                  ].map((item, i) => (
+                    <motion.div 
+                      key={i} 
+                      variants={staggerItem}
+                      className="flex items-center gap-4 bg-white rounded-lg p-4 shadow-sm"
+                    >
+                      <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                        <item.icon className="w-5 h-5 text-primary" />
+                      </div>
+                      <span className="text-gray-700 font-medium">{item.text}</span>
+                    </motion.div>
+                  ))}
+                </motion.div>
+
+                <motion.div
+                  {...fadeIn}
+                  className="bg-white rounded-xl p-6 shadow-sm h-fit"
+                >
+                  <h3 className="font-semibold text-gray-700 mb-4">Why These Work</h3>
+                  <div className="space-y-3">
+                    {[
+                      "Fit naturally with mold, water, and fire jobs",
+                      "Use similar equipment and skillsets",
+                      "Deepen connection to homeowners",
+                      "Create recurring touchpoints",
+                    ].map((item, i) => (
+                      <div key={i} className="flex items-start gap-3">
+                        <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                          <div className="w-2 h-2 rounded-full bg-green-500" />
+                        </div>
+                        <span className="text-gray-600">{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-6 pt-4 border-t border-gray-100">
+                    <p className="text-sm text-gray-500 italic">
+                      This is about strengthening what already works — not changing the business.
+                    </p>
+                  </div>
+                </motion.div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 
         {/* Section 5: Long-Term Relationships */}
         <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
-            <motion.div {...fadeIn} className="max-w-3xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 font-heading">
-                A Focus on Long-Term Homeowner Relationships
-              </h2>
-              <div className="prose prose-lg text-gray-600 space-y-4">
-                <p>
-                  One area I'm interested in building upon is homeowner education and prevention. Offering simple, seasonal guidance — such as freeze-prep checklists, moisture control tips, and leak-prevention reminders — helps homeowners avoid costly damage and reinforces the company as a trusted partner.
+            <div className="max-w-4xl mx-auto">
+              <motion.div {...fadeIn} className="text-center mb-10">
+                <h2 className="text-2xl md:text-3xl font-bold text-primary mb-4 font-heading">
+                  Long-Term Homeowner Relationships
+                </h2>
+                <p className="text-gray-600 max-w-2xl mx-auto">
+                  One area I'm interested in building is homeowner education and prevention — simple, seasonal guidance that reinforces the company as a trusted partner.
                 </p>
-                <p>This type of engagement:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Keeps the brand top-of-mind</li>
-                  <li>Builds trust before emergencies happen</li>
-                  <li>Leads to more inbound calls and referrals</li>
-                </ul>
-                <p>
-                  It's a light-touch program that supports the existing business rather than adding complexity.
-                </p>
-              </div>
-            </motion.div>
-          </div>
-        </section>
+              </motion.div>
 
-        {/* Section 6: My Goal */}
-        <section className="py-16 md:py-20 bg-primary/5">
-          <div className="container mx-auto px-6 md:px-12">
-            <motion.div {...fadeIn} className="max-w-3xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 font-heading">
-                My Goal with This Page
-              </h2>
-              <div className="prose prose-lg text-gray-600 space-y-4">
-                <p>
-                  This page is meant to provide brokers and owners with a clear view of why I'm pursuing acquisition in restoration, how my background aligns with the industry, and how I think about continuity and growth.
-                </p>
-                <p>
-                  I have deep respect for founders and operators in this space, and my intention is to build on the legacy they've created — not overhaul it.
-                </p>
-              </div>
-            </motion.div>
+              <motion.div
+                variants={staggerContainer}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                className="grid md:grid-cols-3 gap-6"
+              >
+                {[
+                  { 
+                    icon: Home, 
+                    title: "Top of Mind", 
+                    desc: "Keeps the brand present before emergencies happen" 
+                  },
+                  { 
+                    icon: Handshake, 
+                    title: "Builds Trust", 
+                    desc: "Establishes credibility through helpful, proactive guidance" 
+                  },
+                  { 
+                    icon: Phone, 
+                    title: "Drives Referrals", 
+                    desc: "Leads to more inbound calls and word-of-mouth" 
+                  },
+                ].map((item, i) => (
+                  <motion.div 
+                    key={i} 
+                    variants={staggerItem}
+                    className="text-center p-6 rounded-xl bg-gray-50"
+                  >
+                    <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                      <item.icon className="w-7 h-7 text-primary" />
+                    </div>
+                    <h3 className="font-semibold text-primary mb-2">{item.title}</h3>
+                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                  </motion.div>
+                ))}
+              </motion.div>
+
+              <motion.p {...fadeIn} className="text-center text-gray-500 mt-8 text-sm">
+                A light-touch program that supports the existing business rather than adding complexity.
+              </motion.p>
+            </div>
           </div>
         </section>
       </main>
